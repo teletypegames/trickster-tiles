@@ -1,2 +1,4 @@
 # The CI pipeline is served by the update server: GET /build/config?platform=phaser
 platform: phaser
+bundler: vite
+typecheck: tsc
