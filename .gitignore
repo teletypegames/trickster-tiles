@@ -6,3 +6,4 @@ dist
 .version
 *.html.zip
 *.metadata.json
+!we.metadata.json
