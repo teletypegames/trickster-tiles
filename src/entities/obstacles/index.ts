@@ -1,3 +1,3 @@
-export { ObstaclePlatformDisappearing } from "./ObstaclePlatformDisappearing";
-export { ObstacleSpikeNormal } from "./ObstacleSpikeNormal";
-export { ObstacleSpikeTricky } from "./ObstacleSpikeTricky";
+export { ObstaclePlatformDisappearing } from "@/entities/obstacles/ObstaclePlatformDisappearing";
+export { ObstacleSpikeNormal } from "@/entities/obstacles/ObstacleSpikeNormal";
+export { ObstacleSpikeTricky } from "@/entities/obstacles/ObstacleSpikeTricky";

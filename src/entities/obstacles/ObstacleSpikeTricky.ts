@@ -1,5 +1,5 @@
 import Phaser from "phaser";
-import { ObstacleSpikeBase } from "./ObstacleSpikeBase";
+import { ObstacleSpikeBase } from "@/entities/obstacles/ObstacleSpikeBase";
 
 export class ObstacleSpikeTricky extends ObstacleSpikeBase {
     static readonly TEXTURE_KEY = "spike-tricky";

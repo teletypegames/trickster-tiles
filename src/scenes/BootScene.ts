@@ -1,11 +1,11 @@
 import Phaser from "phaser";
-import { Player } from "../entities/Player";
-import { Exit } from "../entities/Exit";
-import { Platform } from "../entities/Platform";
+import { Player } from "@/entities/Player";
+import { Exit } from "@/entities/Exit";
+import { Platform } from "@/entities/Platform";
 import {
     ObstacleSpikeNormal,
     ObstacleSpikeTricky,
-} from "../entities/obstacles";
+} from "@/entities/obstacles";
 
 interface SpriteAsset {
     key: string;

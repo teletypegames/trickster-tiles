@@ -1,13 +1,13 @@
 import Phaser from "phaser";
-import { Player } from "../entities/Player";
-import { Exit } from "../entities/Exit";
-import { Platform } from "../entities/Platform";
+import { Player } from "@/entities/Player";
+import { Exit } from "@/entities/Exit";
+import { Platform } from "@/entities/Platform";
 import {
     ObstaclePlatformDisappearing,
     ObstacleSpikeNormal,
     ObstacleSpikeTricky,
-} from "../entities/obstacles";
-import { LevelMatrix, TILE_SIZE, TileType } from "./levelTypes";
+} from "@/entities/obstacles";
+import { LevelMatrix, TILE_SIZE, TileType } from "@/lib/levelTypes";
 
 export interface LoadedLevel {
     player: Player;

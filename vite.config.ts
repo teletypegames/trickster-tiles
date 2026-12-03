@@ -5,4 +5,8 @@ import { defineConfig } from "vite";
 // URLs must be relative to index.html.
 export default defineConfig({
     base: "./",
+    // The sources import each other from the root: @/ is src/ (tsconfig.json paths).
+    resolve: {
+        alias: { "@": "/src" },
+    },
 });

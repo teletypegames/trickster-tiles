@@ -1,14 +1,14 @@
 import Phaser from "phaser";
-import { Player } from "../entities/Player";
-import { Exit } from "../entities/Exit";
-import { Platform } from "../entities/Platform";
+import { Player } from "@/entities/Player";
+import { Exit } from "@/entities/Exit";
+import { Platform } from "@/entities/Platform";
 import {
     ObstaclePlatformDisappearing,
     ObstacleSpikeNormal,
     ObstacleSpikeTricky,
-} from "../entities/obstacles";
-import { LEVELS } from "../levels";
-import { LevelLoader } from "../lib/LevelLoader";
+} from "@/entities/obstacles";
+import { LEVELS } from "@/levels";
+import { LevelLoader } from "@/lib/LevelLoader";
 
 interface SceneData {
     levelIndex?: number;

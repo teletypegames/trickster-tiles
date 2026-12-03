@@ -1,6 +1,6 @@
 import Phaser from "phaser";
-import { BootScene } from "./scenes/BootScene";
-import { GameScene } from "./scenes/GameScene";
+import { BootScene } from "@/scenes/BootScene";
+import { GameScene } from "@/scenes/GameScene";
 
 const GAME_WIDTH = 800;
 const GAME_HEIGHT = 600;
